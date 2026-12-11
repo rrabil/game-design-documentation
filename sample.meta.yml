@@ -1,0 +1,45 @@
+# Facts about this sample. The sample owns them; the portfolio keeps a
+# read-only copy. Scores and grades never go here (they belong to the
+# dashboard). The Docs That Work Kit's schema check validates this file.
+# Fields marked TODO-PLACEHOLDER need a real value before status: published.
+schema_version: 1
+
+id: game-design-documentation
+title: "Calydon: High-Level Design Document"
+description: "A 2011 game design document for Calydon, an action-adventure RPG, rebuilt in 2026 as a docs-as-code website with MkDocs."
+
+practice: Technical Communication
+type: Game design document
+years: "2011–2026"
+role: Game designer and writer
+audience: Game designers and developers
+# Organization, tool, and skill tags. The portfolio's tags.yml holds the
+# allowed values and checks them when it copies this file in.
+tags:
+  - mkdocs
+  - material-for-mkdocs
+  - mermaid
+  - github-pages
+  - docs-as-code
+  - game-design
+
+links:
+  live: https://gamedesigndoc.richardrabil.com
+  repo: https://github.com/rrabil/game-design-documentation
+  original: https://portfolio.richardrabil.com/files/Rabil-High-Level-Game-Design-Document-Calydon-Redacted.pdf
+
+generator: mkdocs
+origin: repo
+status: draft
+updated: 2026-12-11
+ai_disclosure: TODO-PLACEHOLDER-AI-DISCLOSURE
+
+llms_txt_url: https://gamedesigndoc.richardrabil.com/llms.txt
+twin_url_pattern: "{page}index.md"
+# Most-asked pages, in order. Drives the top of llms.txt, the 404 page
+# list, and the guessed-path probe. Paths are relative to the site root.
+top_pages:
+  - /
+  - /01-quick-sheet/
+  - /06-story-structure/
+  - /09-level-walkthrough/

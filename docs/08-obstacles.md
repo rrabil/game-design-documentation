@@ -1,3 +1,7 @@
+---
+description: "The enemies and puzzles that the player must overcome to win the game."
+---
+
 # 8 Obstacles
 
 The main obstacles the player must overcome to win the game include the enemies and puzzles listed in the tables below.

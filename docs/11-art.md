@@ -1,3 +1,7 @@
+---
+description: "Art direction: character designs, weapon and item concept art, and world concept art, based on the Aurora Toolset."
+---
+
 # 11 Art
 
 ## 11.1 Character Designs

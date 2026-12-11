@@ -1,3 +1,7 @@
+---
+description: "The races, main characters, factions, and nationalities in the world of Calydon."
+---
+
 # 5 Races, Characters, Factions, and Nationalities
 
 ## 5.1 Races

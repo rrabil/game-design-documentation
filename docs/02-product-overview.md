@@ -1,3 +1,7 @@
+---
+description: "The story setting of Calydon: the city of Romera, the rise of the Calydonian faith, and the player's mission."
+---
+
 # 2 Product Overview
 
 *Calydon* is an action-adventure RPG set in the fictional city of Romera, the capital of the thriving civilized nation of Ambracia. Romera is experiencing what many people call a “cultural genocide” due to the rise of a new body of believers called the Calydonians.

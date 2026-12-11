@@ -1,3 +1,7 @@
+---
+description: "The seven parts of the story as activity diagrams, with quests, decision points, and the branching ending."
+---
+
 # 6 Story Structure
 
 The story structure has seven main chapters or parts, each of which is illustrated by the activity diagrams below. Within each diagram, the structure is broken down by major activities or quests the player must complete to beat the game. Note that as a result of branching narrative, Part 7 has two subparts. Also note that between quests, the PC generally has an unlimited amount of time to explore unlocked levels or locations.

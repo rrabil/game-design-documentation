@@ -1,3 +1,7 @@
+---
+description: "One-page summary of Calydon: the big idea, genre, category, platform, play mechanic, and target audience."
+---
+
 # 1 Calydon Quick Sheet
 
 ## Big idea

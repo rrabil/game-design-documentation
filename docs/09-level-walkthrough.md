@@ -1,3 +1,7 @@
+---
+description: "The eight major game areas in play order, from Prison Darkhenge to the Calydonian household, with objects, mood, and tone."
+---
+
 # 9 Level Walkthrough
 
 The game has eight major areas and multiple subareas, each of which are described below in the order in which they are encountered in the game.
