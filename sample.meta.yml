@@ -11,7 +11,7 @@ description: "A 2011 game design document for Calydon, an action-adventure RPG, 
 practice: Technical Communication
 type: Game design document
 years: "2011–2026"
-role: Game designer and writer
+role: Game designer, writer, and site builder
 audience: Game designers and developers
 # Organization, tool, and skill tags. The portfolio's tags.yml holds the
 # allowed values and checks them when it copies this file in.
@@ -33,7 +33,7 @@ generator: mkdocs
 origin: repo
 status: draft
 updated: 2026-12-11
-ai_disclosure: TODO-PLACEHOLDER-AI-DISCLOSURE
+ai_disclosure: Written by the author in 2011 with no AI. In 2026, an AI assistant helped convert it to a website and add the agent-ready files.
 
 llms_txt_url: https://gamedesigndoc.richardrabil.com/llms.txt
 twin_url_pattern: "{page}index.md"
