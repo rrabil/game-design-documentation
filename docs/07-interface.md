@@ -1,3 +1,7 @@
+---
+description: "The player interface: the radial menu, the main gameplay screen, and hotkey commands and panels."
+---
+
 # 7 Interface
 
 The interface through which the player interacts with the game is the same interface used in Neverwinter Nights. This section briefly describes the Radial Menu, the Main Gameplay Screen, and Hotkey Commands.

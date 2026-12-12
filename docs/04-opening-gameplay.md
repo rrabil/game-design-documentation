@@ -1,3 +1,7 @@
+---
+description: "Narrative description of the opening scene, the prison escape, and why it makes players keep playing."
+---
+
 # 4 Narrative Description of Opening Gameplay ("The Grabber")
 
 You wake up in your prison cell, head throbbing. Stumbling to your cell door, you’re shocked to find that it’s open. You look around, bewildered, and see no guards in the vicinity. Walking to nearby cells, you quickly learn that the other prisoners are still locked in. When you question them, some quiver with fear, while others claim to have heard cries of death and the sound of monsters. All of them beg you to let them out, but of course you can do nothing without a key.

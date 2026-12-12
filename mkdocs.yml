@@ -64,3 +64,8 @@ markdown_extensions:
 
 plugins:
   - search
+
+# Docs That Work Kit: Markdown twins, page directives, llms.txt, and the
+# helpful 404 page. Reads sample.meta.yml. See AGENTS.md.
+hooks:
+  - hooks/docs_that_work.py

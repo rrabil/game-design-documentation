@@ -10,6 +10,17 @@ Built with [MkDocs](https://www.mkdocs.org/) and the [Material](https://squidfun
 
 Every push to `main` runs the GitHub Actions workflow in `.github/workflows/deploy.yml`. It installs MkDocs, builds the site with `mkdocs build --strict` (which fails on broken internal links), and publishes the result to GitHub Pages.
 
+## Agent-ready output
+
+The site uses the Docs That Work Kit, so AI agents can read it easily. During each build, the hook in `hooks/docs_that_work.py` adds these items:
+
+- **`llms.txt`** at the site root. It lists every page, with the most important pages first.
+- **A Markdown twin of each page** at `<page>/index.md`, for example `/01-quick-sheet/index.md`.
+- **Pointers on each HTML page** that tell an agent where `llms.txt` and the page's twin are. People do not see them.
+- **A list of the main pages on the 404 page**, and a `robots.txt`.
+
+`sample.meta.yml` holds the facts about this sample. `AGENTS.md` gives the rules for AI agents that edit this repo.
+
 ## Preview locally
 
 ```

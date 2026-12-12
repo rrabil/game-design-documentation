@@ -1,3 +1,7 @@
+---
+description: "Audio requirements: character sounds, enemy and NPC sounds, music, and vocal recording."
+---
+
 # 12 Audio Requirements
 
 The sound blueprints in the Aurora Toolset are grouped under six major categories: Animals, Civilization, Magical, Nature, People, and Weather. Depending on the mood and tone of each level, the game will draw a variety of blueprints from these categories. The table below lists an initial sampling of relevant people sounds for six of the levels in *Calydon*:

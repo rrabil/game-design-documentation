@@ -1,3 +1,7 @@
+---
+description: "Controller configuration, character actions, exploration, interface use, and direct effects on the character."
+---
+
 # 10 Gameplay
 
 ## 10.1 Controller Configuration
