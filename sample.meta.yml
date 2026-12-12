@@ -22,6 +22,7 @@ tags:
   - github-pages
   - docs-as-code
   - game-design
+  - technical-communication
 
 links:
   live: https://gamedesigndoc.richardrabil.com
@@ -41,5 +42,6 @@ twin_url_pattern: "{page}index.md"
 top_pages:
   - /
   - /01-quick-sheet/
+  - /02-product-overview/
   - /06-story-structure/
   - /09-level-walkthrough/
