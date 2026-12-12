@@ -17,12 +17,13 @@ audience: Game designers and developers
 # allowed values and checks them when it copies this file in.
 tags:
   - mkdocs
-  - material-for-mkdocs
   - mermaid
   - github-pages
   - docs-as-code
+  - information-architecture
+  - content-migration
+  - ai-ready-docs
   - game-design
-  - technical-communication
 
 links:
   live: https://gamedesigndoc.richardrabil.com
