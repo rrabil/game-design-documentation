@@ -19,6 +19,7 @@ It uses the Docs That Work Kit. The kit's checks verify the agent-ready output o
 | `hooks/use-with-ai.js`, `hooks/use-with-ai.css` | Copies of the kit's "Use with AI" menu. The hook puts them on each page. Do not edit them here. Copy them again from the kit's `menu/` folder. |
 | `agent-docs.config.yml` | Settings for the weekly afdocs score of the live site |
 | `.github/workflows/` | The build and deploy workflow |
+| `.claude/settings.json` | Turns on the `docs` and `dev` plugins from Richard's shared skills library, [rrabil/skills](https://github.com/rrabil/skills). Other agents can use `npx skills add rrabil/skills`. |
 
 ## Rules
 
@@ -28,6 +29,11 @@ It uses the Docs That Work Kit. The kit's checks verify the agent-ready output o
 - Never put scores or grades in `sample.meta.yml`.
 - `extra.use_with_ai` in `mkdocs.yml` turns the "Use with AI" menu on. Now set to the first three options. `true` shows all five options. A list shows only those options, in that order.
 - Keep `top_pages` in `sample.meta.yml` and `pages` in `agent-docs.config.yml` the same.
+
+## Skills
+
+- Before a push, use the library's `precheck` skill. It runs the same checks as the build workflow.
+- To review pages, use `docs-review`. To check pages for AI readers, use `ai-readiness`. The numbered sections are 2011 text, so report problems in them, but do not change their wording.
 
 ## Commands
 
