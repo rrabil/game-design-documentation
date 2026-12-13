@@ -15,7 +15,8 @@ It uses the Docs That Work Kit. The kit's checks verify the agent-ready output o
 | `docs/` | The pages. Each page becomes an HTML page and a Markdown twin. |
 | `mkdocs.yml` | Site settings and the page order |
 | `sample.meta.yml` | Facts about the sample. The portfolio copies this file. |
-| `hooks/docs_that_work.py` | A copy of the kit's MkDocs hook. It builds the Markdown twins, page directives, `llms.txt`, the 404 page list, and `robots.txt`. |
+| `hooks/docs_that_work.py` | A copy of the kit's MkDocs hook. It builds the Markdown twins, page directives, `llms.txt`, the 404 page list, `robots.txt`, and the "Use with AI" menu. |
+| `hooks/use-with-ai.js`, `hooks/use-with-ai.css` | Copies of the kit's "Use with AI" menu. The hook puts them on each page. Do not edit them here. Copy them again from the kit's `menu/` folder. |
 | `agent-docs.config.yml` | Settings for the weekly afdocs score of the live site |
 | `.github/workflows/` | The build and deploy workflow |
 
@@ -25,6 +26,7 @@ It uses the Docs That Work Kit. The kit's checks verify the agent-ready output o
 - Write a `description` in the front matter of every page. `llms.txt` uses it.
 - Link to other pages by their `.md` file, for example `[Section 7](07-interface.md)`.
 - Never put scores or grades in `sample.meta.yml`.
+- `extra.use_with_ai` in `mkdocs.yml` turns the "Use with AI" menu on. Now set to the first three options. `true` shows all five options. A list shows only those options, in that order.
 - Keep `top_pages` in `sample.meta.yml` and `pages` in `agent-docs.config.yml` the same.
 
 ## Commands
