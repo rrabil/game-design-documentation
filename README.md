@@ -18,7 +18,7 @@ The site uses the Docs That Work Kit, so AI agents can read it easily. During ea
 - **A Markdown twin of each page** at `<page>/index.md`, for example `/01-quick-sheet/index.md`.
 - **Pointers on each HTML page** that tell an agent where `llms.txt` and the page's twin are. People do not see them.
 - **A list of the main pages on the 404 page**, and a `robots.txt`.
-- **A "Use with AI" menu** beside each page title. People can copy the page as Markdown, open the Markdown twin or `llms.txt`, or open the page in ChatGPT or Claude. The setting is `extra.use_with_ai` in `mkdocs.yml`.
+- **A "Use with AI" menu** beside each page title. People can copy the page as Markdown, or open the Markdown twin or `llms.txt`. The setting is `extra.use_with_ai` in `mkdocs.yml`.
 
 `sample.meta.yml` holds the facts about this sample. `AGENTS.md` gives the rules for AI agents that edit this repo.
 

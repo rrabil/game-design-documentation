@@ -26,7 +26,7 @@ It uses the Docs That Work Kit. The kit's checks verify the agent-ready output o
 - Write a `description` in the front matter of every page. `llms.txt` uses it.
 - Link to other pages by their `.md` file, for example `[Section 7](07-interface.md)`.
 - Never put scores or grades in `sample.meta.yml`.
-- `extra.use_with_ai` in `mkdocs.yml` turns the "Use with AI" menu on. `true` shows all five options. A list shows only those options, in that order.
+- `extra.use_with_ai` in `mkdocs.yml` turns the "Use with AI" menu on. Now set to the first three options. `true` shows all five options. A list shows only those options, in that order.
 - Keep `top_pages` in `sample.meta.yml` and `pages` in `agent-docs.config.yml` the same.
 
 ## Commands
