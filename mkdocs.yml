@@ -46,6 +46,12 @@ theme:
       accent: indigo
       toggle: {icon: material/weather-sunny, name: Switch to light mode}
 
+# Docs That Work Kit: the "Use with AI" menu beside each page title.
+# true shows all five options. The hook (below) adds it; the menu's files
+# are in hooks/ next to the hook.
+extra:
+  use_with_ai: true
+
 extra_css:
   - stylesheets/extra.css
 
