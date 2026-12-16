@@ -19,7 +19,7 @@ More detailed audio requirements and decisions will be documented as the game de
 
 ## 12.1 Character Sounds
 
-Although voice acting is out of the scope for this game, there are multiple voicesets that come built-in with the Aurora Engine. These include voicesets for males and females from each of the races available in the toolset. A voiceset can be assigned to any given NPC, and the game engine will automatically emit sounds from this set based on triggers within the game, such as when engaging in combat. Such sounds can also be activated when the PC clicks the appropriate buttons in the Radial Menu.
+Although voice acting is out of scope for this game, there are multiple voicesets that come built-in with the Aurora Engine. These include voicesets for males and females from each of the races available in the toolset. A voiceset can be assigned to any given NPC, and the game engine will automatically emit sounds from this set based on triggers within the game, such as when engaging in combat. Such sounds can also be activated when the PC clicks the appropriate buttons in the Radial Menu.
 
 ## 12.2 Enemy / NPC Sounds
 

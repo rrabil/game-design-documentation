@@ -8,7 +8,7 @@ description: "One-page summary of Calydon: the big idea, genre, category, platfo
 
 Calydon is an RPG set in the fictional city of Romera, where a new body of believers called the Calydonians have emerged and precipitated a massive conversion of the populace. As a result, tensions between different power groups intensify, culminating in widespread religious strife, violence, and martyrdom.
 
-To maintain order in the city, the Emperor enlists one called Brynn Harrowmage, a notoriously dangerous prisoner of war, to assassinate the fanatical leader of the Calydonians. In exchange, the Emperor promises to grant Brynn and his captive sister freedom to return to the land from which they were captured. You play the game from the perspective of Brynn as you follow multiple leads, fight enemies, solve puzzles, and face moral dilemmas that raise questions about what religious belief really is. Genre
+To maintain order in the city, the Emperor enlists one called Brynn Harrowmage, a notoriously dangerous prisoner of war, to assassinate the fanatical leader of the Calydonians. In exchange, the Emperor promises to grant Brynn and his captive sister freedom to return to the land from which they were captured. You play the game from the perspective of Brynn as you follow multiple leads, fight enemies, solve puzzles, and face moral dilemmas that raise questions about what religious belief really is.
 
 ## Genre
 
@@ -42,11 +42,11 @@ Please see [Section 7](07-interface.md) for more information about the game’s 
 
 ## Technology
 
-*Calydon* will be built with BioWare’s Neverwinter Nights™ Aurora Toolset, a robust game engine for making PC-based role-playing games. The toolset includes a tile-based terrain editor, script editor, journal editor, conversation editor, and object palettes filled with pre-rendered yet customizable graphics and sound files such as creatures, NPCs, interiors, place-able objects, encounters, and animation effects.
+*Calydon* will be built with BioWare’s Neverwinter Nights™ Aurora Toolset, a robust game engine for making PC-based role-playing games. The toolset includes a tile-based terrain editor, script editor, journal editor, conversation editor, and object palettes filled with pre-rendered yet customizable graphics and sound files such as creatures, NPCs, interiors, placeable objects, encounters, and animation effects.
 
 ## Target Audience
 
-The target audience for *Calydon* consists of action-adventure / RPG enthusiasts in their mid-teens to the late twenties, especially those interested in games that may be simple from a plot perspective and visual design, but clever and thought-provoking in their puzzles and narratives themes.
+The target audience for *Calydon* consists of action-adventure / RPG enthusiasts in their mid-teens to the late twenties, especially those interested in games that may be simple from a plot perspective and visual design, but clever and thought-provoking in their puzzles and narrative themes.
 
 ## Key Features or Unique Selling Points (USPs)
 
