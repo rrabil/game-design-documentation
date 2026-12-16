@@ -28,18 +28,11 @@ After escaping from the prison, the PC emerges into the palace bailey to find a 
 <figcaption>Figure 2: Activity diagram for getting the quest from Emperor Marcus</figcaption>
 
 ```mermaid
-flowchart TB
-    subgraph row1 [" "]
-        direction LR
-        S{{"START<br>Emerge from prison to meet<br>a squadron of soldiers"}} --> A[Meet Damien Carth] --> B[Meet Emperor] --> C[Get quest]
-    end
-    subgraph row2 [" "]
-        direction RL
-        D[See sister] --> E[Get first lead] --> G[Exit palace] --> F((FINISH))
-    end
-    row1 --> row2
-    style row1 fill:none,stroke:none
-    style row2 fill:none,stroke:none
+flowchart LR
+    S{{"START<br>Emerge from prison to meet<br>a squadron of soldiers"}} --> A[Meet Damien Carth] --> B[Meet Emperor] --> C[Get quest] --> D[See sister]
+    F((FINISH)) <--> G[Exit palace] <--> E[Get first lead] <--> D
+    %% The bottom row reads right to left. Each <--> keeps only its left arrowhead.
+    linkStyle 4,5,6 marker-end:none
 ```
 
 </figure>

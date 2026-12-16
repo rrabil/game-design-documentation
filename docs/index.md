@@ -9,7 +9,7 @@ description: "Overview of the Calydon game design document, a 2011 design for an
 
 This design document lays the conceptual foundation for the game: its world, characters, story structure, interface, levels, gameplay, art, and audio.
 
-!!! info "Redacted version"
+!!! note "Redacted version"
 
     Parts of this document are marked <span class="redacted">Redacted</span>. Those passages were removed from the original before it was shared as a writing sample.
 
