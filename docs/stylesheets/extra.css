@@ -41,3 +41,31 @@
 .md-typeset table:not([class]):has(> tbody > tr:only-child) td:last-child {
   min-width: 12em;
 }
+
+/* "Use with AI" menu (from the kit's hook): match the theme. Text the size
+   of the page text, squarer corners, and the theme's own grays and indigo.
+   The kit's files in hooks/ stay unchanged; these rules override them. */
+.uwa {
+  --uwa-text: var(--md-default-fg-color);
+  --uwa-muted: var(--md-default-fg-color--light);
+  --uwa-bg: var(--md-default-bg-color);
+  --uwa-border: var(--md-default-fg-color--lighter);
+  --uwa-hover: var(--md-accent-fg-color--transparent);
+  --uwa-focus: var(--md-accent-fg-color);
+}
+.md-typeset .uwa { font-size: .8rem; }
+.uwa .uwa-trigger { padding: .35rem .65rem; gap: .4rem; border-radius: .2rem; font-weight: 400; }
+.uwa .uwa-trigger svg { width: 18px; height: 18px; }
+.uwa .uwa-trigger .uwa-chevron { width: 15px; height: 15px; }
+.uwa .uwa-trigger:hover,
+.uwa.uwa-open .uwa-trigger { color: var(--md-accent-fg-color); border-color: var(--md-accent-fg-color); }
+.uwa .uwa-menu,
+.uwa .uwa-item,
+.uwa .uwa-icon { border-radius: .2rem; }
+.uwa .uwa-item:hover { color: var(--md-accent-fg-color); }
+
+/* Line the menu button and the edit (pencil) icon up with the middle of
+   the title's letters. Centered on the title's full line, they sat about
+   3px low, because the line has room below the letters for descenders. */
+.md-content .uwa-mkdocs { margin-top: 0; }
+.md-content .md-content__button { margin-top: .275rem; }

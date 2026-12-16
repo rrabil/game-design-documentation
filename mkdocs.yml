@@ -25,6 +25,7 @@ nav:
 theme:
   name: material
   language: en
+  favicon: images/favicon.svg   # white "C" on an indigo square
   icon:
     logo: material/book-open-page-variant-outline
     repo: fontawesome/brands/github
