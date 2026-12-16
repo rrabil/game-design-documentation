@@ -5,7 +5,7 @@ description: "Overview of the Calydon game design document, a 2011 design for an
 
 # Calydon: High-Level Design Document
 
-*Calydon* is an RPG set in the fictional city of Romera, where a new body of believers called the Calydonians have sparked a mass conversion and growing religious strife. The Emperor enlists Brynn Harrowmage, a dangerous prisoner of war, to assassinate the Calydonians' leader in exchange for freedom for Brynn and his captive sister.
+*Calydon* is an RPG set in the fictional city of Romera, where a new body of believers called the Calydonians has sparked a mass conversion and growing religious strife. The Emperor enlists Brynn Harrowmage, a dangerous prisoner of war, to assassinate the Calydonians' leader in exchange for freedom for Brynn and his captive sister.
 
 This design document lays the conceptual foundation for the game: its world, characters, story structure, interface, levels, gameplay, art, and audio.
 
