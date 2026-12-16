@@ -57,3 +57,5 @@ USPs
 Walkthrough
 callouts
 subparts
+[Pp]laceable
+[Pp]ickpocketing
