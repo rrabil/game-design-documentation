@@ -42,11 +42,11 @@ Please see [Section 7](07-interface.md) for more information about the game’s 
 
 ## Technology
 
-*Calydon* will be built with BioWare’s Neverwinter Nights™ Aurora Toolset, a robust game engine for making PC-based role-playing games. The toolset includes a tile-based terrain editor, script editor, journal editor, conversation editor, and object palettes filled with pre-rendered yet customizable graphics and sound files such as creatures, NPCs, interiors, place-able objects, encounters, and animation effects.
+*Calydon* will be built with BioWare’s Neverwinter Nights™ Aurora Toolset, a robust game engine for making PC-based role-playing games. The toolset includes a tile-based terrain editor, script editor, journal editor, conversation editor, and object palettes filled with pre-rendered yet customizable graphics and sound files such as creatures, NPCs, interiors, placeable objects, encounters, and animation effects.
 
 ## Target Audience
 
-The target audience for *Calydon* consists of action-adventure / RPG enthusiasts in their mid-teens to the late twenties, especially those interested in games that may be simple from a plot perspective and visual design, but clever and thought-provoking in their puzzles and narratives themes.
+The target audience for *Calydon* consists of action-adventure / RPG enthusiasts in their mid-teens to the late twenties, especially those interested in games that may be simple from a plot perspective and visual design, but clever and thought-provoking in their puzzles and narrative themes.
 
 ## Key Features or Unique Selling Points (USPs)
 

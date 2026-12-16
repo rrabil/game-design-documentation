@@ -10,7 +10,7 @@ The characters in *Calydon* will be based on existing 2-D character portraits, 3
 
 Some customization may be done with the help of the NWN Viewer and BioWare’s Hakpak Editor, which allow users to view and browse NWN resource files, as well as add custom content files to supplement or override the game’s content. Any custom 2-D portraits must conform to the following specifications:
 
-- Be save in uncompressed, 24-bit, Targa Bitmap (TGA) format
+- Be saved in uncompressed, 24-bit, Targa Bitmap (TGA) format
 
 - Be saved in four different sizes (huge, large, medium, small) in order to be used in the character creation screen, character sheet, main screen portrait, and pop-up dialogue
 
@@ -25,12 +25,12 @@ More detailed designs for the characters will be developed as the game design pr
 | Character          | Physical / Visual Characteristics                                               |
 |------------------------|-------------------------------------------------------------------------------------|
 | Brynn Harrowmage       | Young (early 20s), lean, long dirty blonde hair, gray eyes                          |
-| Damien Carth           | Middle aged, lanky, long red hair, spectacles, green eyes                           |
-| Emperor Marcus Cicero  | Middle aged, lean, broad shouldered, blonde cropped hair, blonde beard and mustache |
+| Damien Carth           | Middle-aged, lanky, long red hair, spectacles, green eyes                           |
+| Emperor Marcus Cicero  | Middle-aged, lean, broad shouldered, blonde cropped hair, blonde beard and mustache |
 | Isabella Harrowmage    | Young (early teens), slender, long auburn hair, green eyes                          |
-| Delilah Elmrock        | Middle aged, slender, dark skinned, long dark hair, purple eyes                     |
+| Delilah Elmrock        | Middle-aged, slender, dark skinned, long dark hair, purple eyes                     |
 | Master Lucius Algernon | Old, dwarven, long and curly red hair, red bushy chops, enormously fat              |
-| Mace Killian           | Middle aged, wears a turban to conceal bald head, black bushy                       |
+| Mace Killian           | Middle-aged, wears a turban to conceal bald head, black bushy                       |
 | Odyssea Thyme          | Old, elfish, long gray and white hair, fair, thin, tall                             |
 | Samuel the Healer      | Very old, short white hair, wrinkled features, slight hunch back,                   |
 

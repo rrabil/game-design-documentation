@@ -8,7 +8,7 @@ You wake up in your prison cell, head throbbing. Stumbling to your cell door, yo
 
 You go down the hall to the nearest juncture where a guard should be, and find it empty. You also find a spear and a shield. Arming yourself, you ascend one level and try to escape through the only exit. But the door is locked.
 
-The only other way you can go is down, down into the dredges of the prison, down where they keep the magical beasts until they must be used for battle. You decide it’s your only hope of finding a way out.
+The only other way you can go is down, down into the dregs of the prison, down where they keep the magical beasts until they must be used for battle. You decide it’s your only hope of finding a way out.
 
 So you return down from where you came. When you enter the lowest chamber where they keep the monsters, you’re attacked immediately and fight for your very life. After slaying the “boss” monster, you find what you’re looking for: a key. There is also a pool of blood nearby and the remnants of a cloak, and you surmise that one of the prison guards has been eaten alive.
 

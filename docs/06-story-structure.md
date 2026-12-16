@@ -25,7 +25,7 @@ flowchart LR
 After escaping from the prison, the PC emerges into the palace bailey to find a squadron of soldiers waiting for him. They escort the PC to Emperor Marcus, who then gives the PC the quest to assassinate Samuel the Healer, the living leader of the Calydonians, in exchange for the freedom of the PC and the PC’s sister.
 
 <figure markdown="block">
-<figcaption>Figure 2: Activity diagram for getting quest from Emperor Marcus</figcaption>
+<figcaption>Figure 2: Activity diagram for getting the quest from Emperor Marcus</figcaption>
 
 ```mermaid
 flowchart TB

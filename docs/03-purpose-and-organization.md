@@ -6,7 +6,7 @@ description: "Why this design document exists and what each of its sections cove
 
 The purpose of this design document is to lay the conceptual foundation for the development and design of *Calydon* using the Neverwinter Nights™ Aurora toolset. As such, it provides a multifaceted view of the level design, gameplay mechanics, narrative design, and other key elements of the game’s development. It describes the world in which the game takes place, the characters, the story structure, and other high-level requirements and specifications.
 
-The remainder of document is divided into the following sections:
+The remainder of this document is divided into the following sections:
 
 - [*Section 4: Narrative Description of Opening Gameplay (aka “The Grabber”)*](04-opening-gameplay.md) – Describes the opening scene and suggests why players will be compelled to keep playing.
 

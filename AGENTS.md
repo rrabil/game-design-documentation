@@ -23,7 +23,7 @@ It uses the Docs That Work Kit. The kit's checks verify the agent-ready output o
 
 ## Rules
 
-- The numbered sections (`docs/01-*.md` to `docs/12-*.md`) are the 2011 text. Do not change their wording. Formatting fixes are allowed.
+- The numbered sections (`docs/01-*.md` to `docs/12-*.md`) are the 2011 text. Do not change their wording. Formatting fixes are allowed. Typo and grammar fixes are allowed only when Richard approves them (he approved a set on 2026-12-16).
 - Write a `description` in the front matter of every page. `llms.txt` uses it.
 - Link to other pages by their `.md` file, for example `[Section 7](07-interface.md)`.
 - Never put scores or grades in `sample.meta.yml`.
