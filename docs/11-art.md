@@ -29,7 +29,7 @@ More detailed designs for the characters will be developed as the game design pr
 | Emperor Marcus Cicero  | Middle-aged, lean, broad shouldered, blonde cropped hair, blonde beard and mustache |
 | Isabella Harrowmage    | Young (early teens), slender, long auburn hair, green eyes                          |
 | Delilah Elmrock        | Middle-aged, slender, dark skinned, long dark hair, purple eyes                     |
-| Master Lucius Algernon | Old, dwarven, long and curly red hair, red bushy chops, enormously fat              |
+| Master Lucius Algernon | Old, long and curly red hair, red bushy chops, enormously fat              |
 | Mace Killian           | Middle-aged, wears a turban to conceal bald head, black bushy                       |
 | Odyssea Thyme          | Old, elfish, long gray and white hair, fair, thin, tall                             |
 | Samuel the Healer      | Very old, short white hair, wrinkled features, slight hunch back,                   |
