@@ -1,0 +1,46 @@
+# Thin caller: every check and the deploy live in the kit's reusable
+# workflows, so a fix in the kit reaches this sample without a sync.
+# Keep the kit ref in `uses:` and `kit-ref:` the same.
+name: Check and deploy
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+  schedule:
+    - cron: "0 12 * * 1" # Mondays: live links and live agent readiness
+  workflow_dispatch:
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build-and-check:
+    if: github.event_name != 'schedule'
+    uses: rrabil/docs-that-work-kit/.github/workflows/build-and-check.yml@main
+    with:
+      kit-repo: rrabil/docs-that-work-kit
+      kit-ref: main
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+
+  agent-readiness:
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    uses: rrabil/docs-that-work-kit/.github/workflows/agent-readiness.yml@main
+    with:
+      kit-repo: rrabil/docs-that-work-kit
+      kit-ref: main
+    permissions:
+      contents: read
+      issues: write
+
+  links-weekly:
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    uses: rrabil/docs-that-work-kit/.github/workflows/links-weekly.yml@main
+    permissions:
+      contents: read
+      issues: write

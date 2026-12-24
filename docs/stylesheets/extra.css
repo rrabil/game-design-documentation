@@ -69,3 +69,23 @@
    3px low, because the line has room below the letters for descenders. */
 .md-content .uwa-mkdocs { margin-top: 0; }
 .md-content .md-content__button { margin-top: .275rem; }
+
+/* Release notes page: a line above its menu item, filter chips (added by
+   docs/javascripts/release-notes.js), and small colored group labels. */
+@media screen and (min-width: 76.25em) {
+  .md-nav--primary > .md-nav__list > .md-nav__item:last-child {
+    margin-top: .6rem; padding-top: .2rem;
+    border-top: 1px solid var(--md-default-fg-color--lightest);
+  }
+}
+.rn-chips { display: flex; flex-wrap: wrap; gap: .4rem; margin: 1em 0; }
+.rn-chip {
+  padding: .25rem .6rem; border-radius: .8rem; cursor: pointer;
+  background: var(--md-default-fg-color--lightest); color: var(--md-default-fg-color);
+  font-size: .6rem;
+}
+.rn-chip:hover { color: var(--md-accent-fg-color); }
+.rn-chip[aria-pressed="true"] { background: #4051b5; color: #fff; font-weight: 500; }
+.md-typeset:has(h1#release-notes) > p:has(> strong:only-child) {
+  margin-bottom: 0; font-size: .7rem; color: var(--md-typeset-a-color);
+}
