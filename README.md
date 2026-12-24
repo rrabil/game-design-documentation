@@ -8,7 +8,12 @@ Built with [MkDocs](https://www.mkdocs.org/) and the [Material](https://squidfun
 
 ## How publishing works
 
-Every push to `main` runs the GitHub Actions workflow in `.github/workflows/deploy.yml`. It installs MkDocs, builds the site with `mkdocs build --strict` (which fails on broken internal links), and publishes the result to GitHub Pages.
+Every push to `main` runs the GitHub Actions workflow in `.github/workflows/ci.yml`. The workflow calls the shared checks in the [Docs That Work Kit](https://github.com/rrabil/docs-that-work-kit): the Vale style check, a link check, the site build, and the kit's own checks. If the required checks pass, it publishes the site to GitHub Pages. Each pull request runs the same checks but publishes nothing.
+
+## Staying up to date
+
+- **Release notes:** a weekly job adds merged changes to [`CHANGELOG.md`](CHANGELOG.md) and drafts an entry for the [release notes page](docs/release-notes.md). It opens a pull request, and nothing publishes until I merge it.
+- **Shared parts:** a weekly check opens an issue when the kit or my [skills library](https://github.com/rrabil/skills) changes. See [`checks/kit-updates/README.md`](checks/kit-updates/README.md).
 
 ## Agent-ready output
 

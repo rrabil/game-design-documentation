@@ -21,6 +21,7 @@ nav:
   - "10. Gameplay": 10-gameplay.md
   - "11. Art": 11-art.md
   - "12. Audio Requirements": 12-audio-requirements.md
+  - Release notes: release-notes.md   # keep this item last
 
 theme:
   name: material
@@ -55,6 +56,10 @@ extra:
 
 extra_css:
   - stylesheets/extra.css
+
+# Filter chips on the release notes page.
+extra_javascript:
+  - javascripts/release-notes.js
 
 markdown_extensions:
   - admonition
