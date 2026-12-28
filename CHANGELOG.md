@@ -2,6 +2,12 @@
 
 All notable changes to this project are in this file. The format follows [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/).
 
+## 2026-12-28
+
+### Changed
+
+- Connect the site to the Docs That Work Kit and skills library ([#7](https://github.com/rrabil/game-design-documentation/pull/7))
+
 ## 2026-12-14
 
 ### Added
