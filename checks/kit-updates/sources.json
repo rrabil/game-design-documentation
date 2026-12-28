@@ -3,7 +3,7 @@
     {
       "name": "Docs That Work kit",
       "repo": "rrabil/docs-that-work-kit",
-      "reviewed": "0c412fdf2945ac31a3a9e4ceab0439e1878c278f",
+      "reviewed": "ce79db3fa10ae113583f2c1209d5a7bebefce2b8",
       "watch": [
         "generators/mkdocs",
         "menu",
@@ -33,7 +33,7 @@
     {
       "name": "Shared skills library",
       "repo": "rrabil/skills",
-      "reviewed": "4542cbba4bc4a00132c5a2b72faac2c1a35c1ac5",
+      "reviewed": "952222cf62bb8c4cee4872b1f1d26838ef8206bc",
       "watch": ["skills"],
       "copies": []
     }
