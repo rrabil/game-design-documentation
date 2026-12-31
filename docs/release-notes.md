@@ -19,7 +19,7 @@ Changes to this web edition of the Calydon design document. The design text foll
 **Fixed**
 
 - The arrow in [Figure 2](06-story-structure.md#62-part-2-get-assassination-quest-from-emperor) now points to the correct step.
-- [Faction tables](05-races-characters-factions.md#53-factions) now wrap on phones and narrow windows.
+- [Faction tables](05-races-characters-factions.md#52-factions) now wrap on phones and narrow windows.
 - Fixed typos and grammar in the 2011 sections.
 - Finished two descriptions in [section 11.1](11-art.md#111-character-designs) that were cut off.
 

@@ -10,7 +10,7 @@ The remainder of this document is divided into the following sections:
 
 - [*Section 4: Narrative Description of Opening Gameplay (aka “The Grabber”)*](04-opening-gameplay.md) – Describes the opening scene and suggests why players will be compelled to keep playing.
 
-- [*Section 5: Races, Characters, Factions, and Nationalities*](05-races-characters-factions.md) – Describes the main characters, factions, and nationalities in the game.
+- [*Section 5: Characters, Factions, and Nationalities*](05-races-characters-factions.md) – Describes the main characters, factions, and nationalities in the game.
 
 - [*Section 6: Story Structure*](06-story-structure.md) – Describes the order of events in the game using a process flow diagram and decision points.
 

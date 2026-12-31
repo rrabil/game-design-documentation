@@ -1,22 +1,18 @@
 ---
-description: "The races, main characters, factions, and nationalities in the world of Calydon."
+description: "The main characters, factions, and nationalities in the world of Calydon."
 ---
 
-# 5 Races, Characters, Factions, and Nationalities
+# 5 Characters, Factions, and Nationalities
 
-## 5.1 Races
+## 5.1 Characters
 
-Everyone in *Calydon* is human, and the characters are grounded in history. The game has no elves, dwarves, or other fantasy races.
-
-## 5.2 Characters
-
-The characters described below are the people with whom the PC interacts the most. They are significant in terms of their relevance to the plot and/or their roles in helping or hindering the PC in achieving his goals.
+The characters described below are the people with whom the PC interacts the most. Everyone in the game is human. They are significant in terms of their relevance to the plot and/or their roles in helping or hindering the PC in achieving his goals.
 
 !!! note
 
     This high-level design document is only intended to give an initial view into the characters. As development of the game moves forward, this document will be updated to capture decisions about character relationships and additional categories such as their skills and physical attributes (e.g., height, weight, body type, eye color, etc.).
 
-### 5.2.1 Brynn Harrowmage (Protagonist)
+### 5.1.1 Brynn Harrowmage (Protagonist)
 
 | Category | Description |
 |---|---|
@@ -26,7 +22,7 @@ The characters described below are the people with whom the PC interacts the mos
 | Nationality | Briton |
 | General Disposition | Witty, experienced, charming, strong, tactical, stealthy |
 
-### 5.2.2 Tigellinus
+### 5.1.2 Tigellinus
 
 | Category | Description |
 |---|---|
@@ -36,7 +32,7 @@ The characters described below are the people with whom the PC interacts the mos
 | Nationality | Roman |
 | General Disposition | Stern, calculating, judgmental, cunning, ambitious, brooding |
 
-### 5.2.3 Emperor Nero
+### 5.1.3 Emperor Nero
 
 | Category | Description |
 |---|---|
@@ -46,7 +42,7 @@ The characters described below are the people with whom the PC interacts the mos
 | Nationality | Roman |
 | General Disposition | Strong, idealistic, intelligent, shrewd |
 
-### 5.2.4 Bellicia Harrowmage
+### 5.1.4 Bellicia Harrowmage
 
 | Category | Description |
 |---|---|
@@ -56,7 +52,7 @@ The characters described below are the people with whom the PC interacts the mos
 | Nationality | Briton |
 | General Disposition | Compassionate, courageous, intelligent, well-spoken |
 
-### 5.2.5 Delilah Elmrock
+### 5.1.5 Delilah Elmrock
 
 | Category | Description |
 |---|---|
@@ -66,7 +62,7 @@ The characters described below are the people with whom the PC interacts the mos
 | Nationality | Roman |
 | General Disposition | Graceful, intelligent, bitter, witty |
 
-### 5.2.6 Master Algernus
+### 5.1.6 Master Algernus
 
 | Category | Description |
 |---|---|
@@ -75,7 +71,7 @@ The characters described below are the people with whom the PC interacts the mos
 | Biography | Master Algernus is an eccentric scholar who teaches about symbols. He is extremely smart and inquisitive, but he is not particularly clean or organized. His students often find him absent-minded, in fact. Without the help of his assistant, Ralf, his office and library would be a mess. Still, he has done much research on the symbols and religions of different cultures, and he is widely reputed for his books on the subject.<br><br><span class="redacted">Rest of the write-up is redacted</span>|
 | General Disposition | Boisterous, jovial, inquisitive, intelligent, eccentric |
 
-### 5.2.7 The Apostle Paul
+### 5.1.7 The Apostle Paul
 
 | Category | Description |
 |---|---|
@@ -85,7 +81,7 @@ The characters described below are the people with whom the PC interacts the mos
 | Nationality | Jewish, from Tarsus, and a Roman citizen |
 | General Disposition | Kind, wise, joyful, courageous, patient, loving, gentle |
 
-### 5.2.8 Fabius Tillius
+### 5.1.8 Fabius Tillius
 
 | Category | Description |
 |---|---|
@@ -95,7 +91,7 @@ The characters described below are the people with whom the PC interacts the mos
 | Nationality | To be decided |
 | General Disposition | Cunning, strong, gruff, shrewd |
 
-### 5.2.9 Odyssea Thyme
+### 5.1.9 Odyssea Thyme
 
 | Category | Description |
 |---|---|
@@ -105,7 +101,7 @@ The characters described below are the people with whom the PC interacts the mos
 | Nationality | Roman |
 | General Disposition | Cunning, ambitious, intelligent, foul-tempered, bitter |
 
-## 5.3 Factions
+## 5.2 Factions
 
 Factions in *Calydon* are politically, religiously, or secularly based power groups. The word “factions” is not used in the game itself; it is simply a way for the designers and developers to organize the characters and groups in the game. There are three main categories of factions in *Calydon*: religious factions, political factions, and secular factions. Most if not all of the characters in the game would identify themselves with one or more of these factions.
 
@@ -113,7 +109,7 @@ Factions in *Calydon* are politically, religiously, or secularly based power gro
 
     As the game design progresses, more specifications will be captured for these factions in a narrative design document, such as each faction’s leader(s), group’s objectives, powers, fears, symbols, and infrastructure.
 
-### 5.3.1 Religious Factions
+### 5.2.1 Religious Factions
 
 #### The Christians
 
@@ -139,7 +135,7 @@ Factions in *Calydon* are politically, religiously, or secularly based power gro
 |---|---|
 | The Suns are followers of Rome’s old religion. They are a polytheistic body of believers, and they have gods for the seasons, for emotions such as love, and for the elements of the earth. The Suns have many rituals and ceremonies and temples, as well as a body of priests in positions of power throughout the Roman Empire. | • Nero<br>• Tigellinus<br>• Odyssea Thyme<br>• Minor NPCs encountered in the Imperial Palace, the Forum, and Algernus’s school. |
 
-### 5.3.2 Political Factions
+### 5.2.2 Political Factions
 
 #### The Optimates
 
@@ -153,7 +149,7 @@ Factions in *Calydon* are politically, religiously, or secularly based power gro
 |---|---|
 | The Populares are politicians who represent the interests of the people. They push for a more democratic system of government. They tend to be less organized than the Optimates, and they like to move quickly to get things done. | • Minor NPCs encountered in the Imperial Palace, the Forum and Algernus’s school. |
 
-### 5.3.3 Secular Factions
+### 5.2.3 Secular Factions
 
 #### The Lanterns
 
@@ -173,23 +169,23 @@ Factions in *Calydon* are politically, religiously, or secularly based power gro
 |---|---|
 | This is a guild of professional craftsmen and business owners, such as dyers, blacksmiths, architects, plumbers, and masons. Their agendas, like the Fielders, are explicitly economic in nature—i.e., to promote their interests and skills before the Emperor and the Senate, and to ensure trade is thriving. | • Minor NPCs encountered in the Imperial Palace, the Forum and Algernus’s school. |
 
-## 5.4 Nationalities
+## 5.3 Nationalities
 
 Nationalities in *Calydon* refers to a character’s ethnic background. Most of the characters in the game are Roman, but other nationalities exist.
 
-### 5.4.1 Roman
+### 5.3.1 Roman
 
 | Description | **In-Game Characters** |
 |---|---|
 | Any legal citizen of Rome is a Roman. This includes many of the inhabitants of the city. Outsiders can become Roman citizens. Many people, however, are under the dominion of the Roman Empire but choose not to become citizens, as it involves a rejection of their former identities. Romans are generally very pragmatic people with a penchant for law and order. | • Emperor Nero<br>• Tigellinus<br>• Delilah Elmrock<br>• Trisha Elmrock<br>• Master Algernus<br>• Odyssea Thyme<br>• Minor NPCs encountered in the Imperial Palace, the Forum and Algernus’s school. |
 
-### 5.4.2 Jewish
+### 5.3.2 Jewish
 
 | Description | **In-Game Characters** |
 |---|---|
 | Being Jewish is an ethnic as well as religious identity. The Jewish people follow strict moral codes and dietary laws. | • The apostle Paul |
 
-### 5.4.3 Briton
+### 5.3.3 Briton
 
 | Description | **In-Game Characters** |
 |---|---|

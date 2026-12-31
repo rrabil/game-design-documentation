@@ -8,9 +8,13 @@ description: "The player interface: prompts, the main gameplay screen, and menus
 
 ## 7.1 Prompts
 
+<span class="redacted">Screenshot redacted</span>
+
 When the PC is near something to use, examine, or talk to, a small prompt shows the key and the action, such as “E: Open the door.” The player presses the key to perform the action.
 
 ## 7.2 The Main Gameplay Screen
+
+<span class="redacted">Screenshot redacted</span>
 
 The Main Gameplay Screen shows the game world from the side, like a dollhouse with the front taken off. The table below describes the primary sections of the screen.
 

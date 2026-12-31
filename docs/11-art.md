@@ -20,7 +20,7 @@ More detailed designs for the characters will be developed as the game design pr
 |---|---|
 | Brynn Harrowmage | Young (early 20s), lean, long dirty blonde hair, gray eyes |
 | Tigellinus | Middle-aged, lanky, long red hair, green eyes |
-| Emperor Nero | Middle-aged, lean, broad shouldered, blonde cropped hair, blonde beard and mustache |
+| Emperor Nero | Young (about 25), lean, broad shouldered, blonde cropped hair, blonde beard and mustache |
 | Bellicia Harrowmage | Young (18), slender, long auburn hair, green eyes |
 | Delilah Elmrock | Middle-aged, slender, dark skinned, long dark hair |
 | Master Algernus | Old, long and curly red hair, red bushy chops, enormously fat |
