@@ -5,7 +5,7 @@ description: "What changed on this web edition of the Calydon game design docume
 
 # Release notes
 
-Changes to this web edition of the Calydon design document. The 2011 design text does not change, apart from small corrections. New entries appear when a week has changes a reader can see.
+Changes to this web edition of the Calydon design document. The design text follows the current decisions for the game. The [original 2011 PDF](https://portfolio.richardrabil.com/files/Rabil-High-Level-Game-Design-Document-Calydon-Redacted.pdf) shows the first version. New entries appear when a week has changes a reader can see.
 
 ## Week of December 14, 2026
 
@@ -19,7 +19,7 @@ Changes to this web edition of the Calydon design document. The 2011 design text
 **Fixed**
 
 - The arrow in [Figure 2](06-story-structure.md#62-part-2-get-assassination-quest-from-emperor) now points to the correct step.
-- [Faction tables](05-races-characters-factions.md#53-factions) now wrap on phones and narrow windows.
+- [Faction tables](05-races-characters-factions.md#52-factions) now wrap on phones and narrow windows.
 - Fixed typos and grammar in the 2011 sections.
 - Finished two descriptions in [section 11.1](11-art.md#111-character-designs) that were cut off.
 

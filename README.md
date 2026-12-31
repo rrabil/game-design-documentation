@@ -1,6 +1,6 @@
 # Calydon: High-Level Design Document
 
-A docs-as-code web edition of my 2011 game design document for *Calydon*, an action-adventure RPG built on the Neverwinter Nights Aurora Toolset.
+A docs-as-code web edition of my game design document for *Calydon*, a narrative adventure set in Nero's Rome. I wrote the document in 2011, and updated it in 2026 to match the current design of the game.
 
 **Live site:** https://gamedesigndoc.richardrabil.com/
 
@@ -38,7 +38,7 @@ mkdocs serve        # opens a live preview at http://127.0.0.1:8000
 
 The section pages were first generated from the original Word document with [pandoc](https://pandoc.org/), using the scripts in `_source/` (`clean.lua` flattens table cells and strips Word formatting; `split.py` splits the document into one numbered page per section). After that first pass, the Markdown files are the source of truth and are edited by hand. The Word file stays local.
 
-The activity diagrams in Section 6 were redrawn as [Mermaid](https://mermaid.js.org/) diagrams, so they live in the Markdown as text. Figure 4 is a crop of the original PDF, because its numbered callouts were drawn in Word on top of the screenshot.
+The activity diagrams in Section 6 were redrawn as [Mermaid](https://mermaid.js.org/) diagrams, so they live in the Markdown as text.
 
 ## Notes
 

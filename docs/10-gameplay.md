@@ -6,63 +6,41 @@ description: "Controller configuration, character actions, exploration, interfac
 
 ## 10.1 Controller Configuration
 
-The default controller configuration is the same as the Neverwinter Nights keyboard commands.
+The table below lists the controls in the current prototype. The final controls may change.
 
-| Control Category | Key     | Mouse                          |
-|----------------------|-------------|------------------------------------|
-| Rotate Camera Left   | Left Arrow  | Move mouse all the way left        |
-| Rotate Camera Right  | Right Arrow | Move mouse all the way right       |
-| Zoom In              | Up Arrow    | Mouse wheel forward                |
-| Zoom Out             | Down Arrow  | Mouse wheel backward               |
-| Zoom In Full         | Home        | Mouse wheel forward                |
-| Zoom Out Full        | End         | Mouse wheel backward               |
-| Pitch Camera Up      | Page Up     | Move mouse all the way up          |
-| Pitch Camera Down    | Page Down   | Move mouse all the way down        |
-| Camera Up Full       | Insert      | Hold mouse all the way up          |
-| Camera Down Full     | Delete      | Hold mouse all the way down        |
-| Step Left            | Q           | Left click in Main Gameplay Screen |
-| Step Right           | E           | Left click in Main Gameplay Screen |
-| Forward Run          | W           | Left click in Main Gameplay Screen |
-| Back                 | S           | Left click in Main Gameplay Screen |
-| Turn Left            | A           | Left click in Main Gameplay Screen |
-| Turn Right           | D           | Left click in Main Gameplay Screen |
-| Inventory            | I           | Click Options Box or Radial Menu   |
-| Quick Chat           | V           | --                                 |
-| Journal              | J           | Click Options Box or Radial Menu   |
-| Character Sheet      | C           | Click Options Box or Radial Menu   |
-| Spell Book           | B           | Click Options Box or Radial Menu   |
-| Map                  | M           | Click Options Box or Radial Menu   |
-| PVP Panel            | P           | --                                 |
-| Options              | O           | Click Options Box                  |
-| Quick Inspect        | Tab         | Click Radial Menu                  |
-| Hide/Show GUI        | H           | --                                 |
-| Quick Save           | G           | --                                 |
-| Pause                | Spacebar    | --                                 |
-| Tool Tips            | I           | --                                 |
+| Control Category | Key | Mouse |
+|---|---|---|
+| Walk Left | Left Arrow or A | -- |
+| Walk Right | Right Arrow or D | -- |
+| Go Up Stairs | Up Arrow or W | -- |
+| Go Down Stairs | Down Arrow or S | -- |
+| Run | Hold Shift | -- |
+| Use, Examine, or Talk | E | -- |
+| Continue a Conversation | Spacebar, Enter, or E | Left click |
+| Choose an Answer or a Fight Move | Number keys | Left click |
 
 ## 10.2 Character Actions
 
-The following table describes the actions that the PC will be able to perform, as well as rules that the game will use to impose penalties or bonuses. These are based on the built-in controls and rule set of the Aurora Toolset.
+The following table describes the actions that the PC will be able to perform, as well as the rules that shape them. The rules are a trimmed version of the System Reference Document (SRD) 5.1, the free core rules of *Dungeons & Dragons*.
 
-| Interaction Category | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-|--------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Movement                 | The PC will play the game from a 3-D third person perspective. As shown in the controller configuration, the character will be able to run forward, back, and so on. There are many factors which affect movement, however.<br>• Characters cannot run when they are in stealth mode<br>• Characters cannot run when they are in detect mode<br>• Lightly-encumbered characters cannot run<br>• Heavily-encumbered characters cannot run and also have a 50% movement penalty                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
-| Character Interactions   | The PC has a number of options in terms of interacting with other non-player characters (NPCs). These interactions are defined by the type of NPC the PC encounters.<br>• The PC can initiate dialogue with the following types of NPCs to obtain quests, items, and information: Neutral, Friendly, and Invulnerable NPCs. Some NPCs may be of the type Busy, in which case the PC cannot interact with them until they finish their task.<br>• The PC must fight a number of NPCs and monsters to progress through the game. Hostile NPCs will attack the PC by default. Neutral NPCs, if attacked, will become hostile and attack the PC.<br>• Some NPCs are Invulnerable and cannot be attacked, since they are critical to advancing the plot.                                                                                                                                                                                                                                                                                                                                          |
-| Combat                   | Below is a sampling of the combat-related rules in the game. Combat typically happens through the Radial Menu and Quickbar controls.<br>• The PC can invoke the Radial Menu on an NPC. Any option that the PC chooses will be directed at that NPC.<br>• The PC can put combat items in the Quickbar, such as spells, weapons, and special attacks. The PC can then select the item and then choose an object to be targeted.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
-| Weapons                  | The player will be able to acquire weapons such as spears, swords, or daggers in order to defeat the enemies that are encountered. The type of weapon the player acquires will determine what types of attacks they can perform. There are many weapons and weapon properties that come with the Aurora Toolset. Weapons are a type of equipment the PC can acquire. For more details on equipment, see the Equipment category below.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
-| Equipment                | The player will be able to acquire equipment, magic items, and/or treasure in a number of ways:<br>• Looting corpses<br>• Opening crates and chests<br>• Pickpocketing<br>• Purchasing items from stores and merchants<br>• Receiving items as rewards after finishing quests<br><br>In terms of the *types* of equipment the PC will be able to acquire, the Aurora Toolset provides several major categories and multiple sub-categories, as listed below. *Calydon* will include equipment from every one of these categories at some point in the game.<br>• Armor – Everything from clothing to heavy armor to tower shields.<br>• Weapons – Everything from small one-handed weapons to large weapons that only giants can wield, as well as weapons for melee and ranged attacks.<br>• Miscellaneous Items – Amulets, rings, bags, etc.<br>• Magic Items – Magic weapons, potions, scrolls, rods, etc.<br>• Lore – A spell or skill which lets you identify unidentified items.<br>• Loot – Armor, weapons, etc., found while completing adventures. |
+| Interaction Category | Description |
+|---|---|
+| Movement | The PC walks, runs, and climbs stairs, seen from the side. |
+| Character Interactions | The PC has a number of options in terms of interacting with other non-player characters (NPCs).<br>• The PC can initiate dialogue with NPCs, including the prison guards, to obtain quests, items, and information. Conversations branch, and some choices depend on a skill check, which is a roll of the dice.<br>• The PC must fight a number of enemies to progress through the game.<br>• Some NPCs cannot be attacked, since they are critical to advancing the plot. |
+| Combat | Combat is turn-based. The PC and the enemy take turns, and the player picks each move from a numbered list. The first fight cannot be avoided. |
+| Pathways | The PC has no class. Instead, he grows along four pathways, based on how the player solves problems. A few key moments offer a different route for each pathway.<br>• Fight – Face it with a weapon.<br>• Sneak – Get past it unseen.<br>• Talk – Persuade, bargain, trick, or threaten.<br>• Faith – Pray, and face spiritual evil. |
+| Weapons | The PC starts with a spear. Other weapons, such as swords and daggers, come later. |
+| Equipment | Some objects matter to the story, such as keys. Armor, magic items, loot, and shops are still being decided. |
 
 ## 10.3 Exploration
 
-The player will be able to explore areas in *Calydon* in a free roaming manner. That is, the PC will have an open environment through which to follow leads, find quests, initiate conversations with NPCs, get information about the game world, and fight enemies. There will be “doors” separating the major levels or areas from each other (e.g., there will be doors between the gates of the city and the surrounding countryside, or between the city streets and entrances to major buildings). These doors cause a pause in the game and a load screen to appear to allow the next area to load.
+The player will be able to explore areas in *Calydon* in a free roaming manner. That is, the PC will have an open environment through which to follow leads, find quests, initiate conversations with NPCs, get information about the game world, and fight enemies. There will be “doors” separating the major levels or areas from each other (e.g., between the city streets and entrances to major buildings).
 
-In terms of finding objects during exploration, there are a variety of options and scripts that come with the Aurora Toolset, such as opening chests and looting dead bodies. Also, as the PC explores certain areas, they may set off triggers which spawn monsters or some type of enemy. Examples of areas where such “encounters” will occur include:
+As the PC explores certain areas, they may run into enemies. Examples of areas where such “encounters” will occur include:
 
-- Exploring dungeons or catacombs is likely to trigger encounters with magical beasts, aberrations, undead, etc.
+- Exploring dungeons or catacombs is likely to lead to the most dangerous encounters
 
-- Walking through narrow alleys in the city is likely to trigger encounters with bandits and assassins.
-
-- Walking through the open fields surrounding the city is likely to trigger encounters with hostile animals
+- Walking through narrow alleys in the city is likely to trigger encounters with bandits and assassins
 
 ## 10.4 Interface
 
@@ -70,13 +48,13 @@ Please see [Section 7: Interface](07-interface.md) for a description of the inte
 
 ## 10.5 Direct Effects on the Character
 
-Effects on the character can take the form of spells, damage, combat bonuses or penalties, or movement penalties. The Status Bar of the interface displays the effects on a character. The table below summarizes some of the high-level effects that *Calydon* will include as part of its gameplay. The way these effects work will be determined for the most part by the built-in rules of the Aurora Toolset.
+The table below summarizes some of the high-level effects that *Calydon* will include as part of its gameplay. The exact numbers will be set in a separate rules specification.
 
-| Effect Category                 | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
-|-------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Health                              | Following the Neverwinter Nights rule set, health is the number of hit points the PC has. As explained below under the “Level Up” category, players can increase their hit points by gaining levels.                                                                                                                                                                                                                                                                                                                                                             |
-| Damage                              | When the PC engages in combat, an enemy can make an attack that hurts the PC. Likewise, the PC makes attacks which damage the enemy. Technically, these interactions are called attack rolls. If an attack roll exceeds or is equal to a character’s Armor Class, then a hit is scored. The PC can also inflict and receive damage by way of spells. See the spells category below.                                                                                                                                                                                |
-| Effects from Spells and Magic Items | Spells and magic items are perhaps the most frequent cause of direct effects on the PC. The Neverwinter Nights rule set specifies a wide range of game effects which can be applied to the PC. Below is a sampling of the effects that will be made possible via spells and magic items in *Calydon*.<br>• Ability Score<br>• Blindness<br>• Damage Modified<br>• Entangled<br>• Paralysis<br>• Spell Resistance                                                                                                                       |
-| Replenishment                       | The easiest way for a PC to replenish hit points is by resting. This is an option in the Radial Menu. Other ways to replenish include: healing potions, healing spells, and the Heal skill.                                                                                                                                                                                                                                                                                                                                                                        |
-| Character Death                     | The PC loses hit points when damaged. When the PC’s hit points reach zero, the PC dies. When the PC dies, the player can choose to re-spawn, but they will lose experience and gold in doing so.                                                                                                                                                                                                                                                                                                                                                                   |
-| Level Up                            | As the PC progresses throughout the game, they gain levels that grant them access to more skills, spells, and special abilities. The primary way the PC levels up is by earning experience points (XP). XP is mainly earned as a reward for defeating enemies and solving puzzles. The Neverwinter Nights rules surrounding XP and gaining levels include the following:<br>• The PC earns XP immediately after defeating a monster<br>• The PC earns XP after finishing a quest or adventure<br>• The PC gains a level when enough XP has been earned |
+| Effect Category | Description |
+|---|---|
+| Health | Health is the number of hit points the PC has. |
+| Damage | When the PC engages in combat, an enemy can make an attack that hurts the PC. Likewise, the PC makes attacks which damage the enemy. Technically, these interactions are called attack rolls. If an attack roll exceeds or is equal to a character’s Armor Class, then a hit is scored. |
+| Effects from Spells and Magic Items | Still being decided, along with how much magic the game has. |
+| Replenishment | How the PC regains hit points is still being decided. |
+| Character Death | The PC loses hit points when damaged. When the PC’s hit points reach zero, the PC dies. The player can then try again from the last automatic save, at the start of the scene. |
+| Growth | Growth replaces experience points and levels. The PC grows by doing: the game notices whether the player fights, sneaks, talks, or relies on faith, and the PC gets better in that direction. |

@@ -4,7 +4,7 @@ Standing context for AI agents that work in this repo.
 
 ## What this repo is
 
-Calydon: High-Level Design Document. A 2011 game design document for an action-adventure RPG, rebuilt in 2026 as a docs-as-code website with MkDocs and the Material theme.
+Calydon: High-Level Design Document. A 2011 game design document, rebuilt in 2026 as a docs-as-code website with MkDocs and the Material theme. In December 2026, Richard had the design text updated to match his current decisions for the game.
 
 It uses two shared repos:
 
@@ -31,7 +31,8 @@ It uses two shared repos:
 
 ## Rules
 
-- The numbered sections (`docs/01-*.md` to `docs/12-*.md`) are the 2011 text. Do not change their wording. Formatting fixes are allowed. Typo and grammar fixes are allowed only when Richard approves them (he approved a set on 2026-12-16).
+- The numbered sections (`docs/01-*.md` to `docs/12-*.md`) hold the design. Change their wording only when Richard asks for it, for example to match new design decisions. Keep the section order and numbers. Where no newer decision exists, keep the 2011 wording.
+- Keep each redacted passage redacted. This repo is public. Never put redacted story details in a page, a branch name, a commit, or a pull request, even if a private source spells them out.
 - Write a `description` in the front matter of every page. `llms.txt` uses it.
 - Link to other pages by their `.md` file, for example `[Section 7](07-interface.md)`.
 - Never put scores or grades in `sample.meta.yml`.
@@ -75,7 +76,7 @@ To change how a kit file looks on this site, put the override in `docs/styleshee
 ## Skills
 
 - Before a push, use the library's `precheck` skill. It runs the same checks as `ci.yml`.
-- To review pages, use `docs-review`. To check pages for AI readers, use `ai-readiness`. The numbered sections are 2011 text, so report problems in them, but do not change their wording.
+- To review pages, use `docs-review`. To check pages for AI readers, use `ai-readiness`. Report problems in the numbered sections, but do not change their wording unless Richard asks.
 
 ## Commands
 

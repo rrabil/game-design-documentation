@@ -4,13 +4,13 @@ description: "Why this design document exists and what each of its sections cove
 
 # 3 Purpose and Organization of This Document
 
-The purpose of this design document is to lay the conceptual foundation for the development and design of *Calydon* using the Neverwinter Nights™ Aurora toolset. As such, it provides a multifaceted view of the level design, gameplay mechanics, narrative design, and other key elements of the game’s development. It describes the world in which the game takes place, the characters, the story structure, and other high-level requirements and specifications.
+The purpose of this design document is to lay the conceptual foundation for the development and design of *Calydon*, a standalone game built in Godot 4. As such, it provides a multifaceted view of the level design, gameplay mechanics, narrative design, and other key elements of the game’s development. It describes the world in which the game takes place, the characters, the story structure, and other high-level requirements and specifications.
 
 The remainder of this document is divided into the following sections:
 
 - [*Section 4: Narrative Description of Opening Gameplay (aka “The Grabber”)*](04-opening-gameplay.md) – Describes the opening scene and suggests why players will be compelled to keep playing.
 
-- [*Section 5: Races, Characters, Factions, and Nationalities*](05-races-characters-factions.md) – Describes the main characters and factions in the game.
+- [*Section 5: Characters, Factions, and Nationalities*](05-races-characters-factions.md) – Describes the main characters, factions, and nationalities in the game.
 
 - [*Section 6: Story Structure*](06-story-structure.md) – Describes the order of events in the game using a process flow diagram and decision points.
 
