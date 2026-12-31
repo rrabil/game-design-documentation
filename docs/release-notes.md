@@ -5,7 +5,7 @@ description: "What changed on this web edition of the Calydon game design docume
 
 # Release notes
 
-Changes to this web edition of the Calydon design document. The 2011 design text does not change, apart from small corrections. New entries appear when a week has changes a reader can see.
+Changes to this web edition of the Calydon design document. The design text follows the current decisions for the game. The [original 2011 PDF](https://portfolio.richardrabil.com/files/Rabil-High-Level-Game-Design-Document-Calydon-Redacted.pdf) shows the first version. New entries appear when a week has changes a reader can see.
 
 ## Week of December 14, 2026
 

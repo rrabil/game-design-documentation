@@ -8,28 +8,28 @@ The story structure has seven main chapters or parts, each of which is illustrat
 
 ## 6.1 Part 1: Escape from Prison Darkhenge
 
-Prison Darkhenge is where the game starts. The PC wakes up one day, and the door to the cell is mysteriously open. The PC exits the prison and must find a key to unlock the uppermost door of the prison.
+Prison Darkhenge is where the game starts. The PC wakes up one day, and the door to the cell is mysteriously open. The PC must find a key to unlock the uppermost door of the prison.
 
 <figure markdown="block">
 <figcaption>Figure 1: Activity diagram for escaping from Prison Darkhenge</figcaption>
 
 ```mermaid
 flowchart LR
-    S{{"START<br>Wake up from drugged state to find<br>prison cell door mysteriously open"}} --> A[Find spear] --> B[Slay creep] --> C[Get key] --> D[Exit prison] --> F((FINISH))
+    S{{"START<br>Wake up from drugged state to find<br>prison cell door mysteriously open"}} --> A[Find spear] --> B[Fight the lion] --> C["Get key: fight,<br>sneak, talk, or faith"] --> D[Exit prison] --> F((FINISH))
 ```
 
 </figure>
 
 ## 6.2 Part 2: Get assassination quest from Emperor
 
-After escaping from the prison, the PC emerges into the palace bailey to find a squadron of soldiers waiting for him. They escort the PC to Emperor Marcus, who then gives the PC the quest to assassinate Samuel the Healer, the living leader of the Calydonians, in exchange for the freedom of the PC and the PC’s sister.
+After escaping from the prison, the PC emerges into the palace bailey to find a squadron of soldiers waiting for him. Tigellinus takes the PC to Nero, who then gives the PC the quest to assassinate the apostle Paul in exchange for the freedom of the PC and the PC’s sister. Before setting out, the PC talks with his sister, Bellicia, for a little while.
 
 <figure markdown="block">
-<figcaption>Figure 2: Activity diagram for getting the quest from Emperor Marcus</figcaption>
+<figcaption>Figure 2: Activity diagram for getting the quest from Nero</figcaption>
 
 ```mermaid
 flowchart LR
-    S{{"START<br>Emerge from prison to meet<br>a squadron of soldiers"}} --> A[Meet Damien Carth] --> B[Meet Emperor] --> C[Get quest] --> D[See sister]
+    S{{"START<br>Emerge from prison to meet<br>a squadron of soldiers"}} --> A[Meet Tigellinus] --> B[Meet Nero] --> C[Get quest] --> D[Talk with sister]
     F((FINISH)) <--> G[Exit palace] <--> E[Get first lead] <--> D
     %% The bottom row reads right to left. Each <--> keeps only its left arrowhead.
     linkStyle 4,5,6 marker-end:none

@@ -6,7 +6,7 @@ schema_version: 1
 
 id: game-design-documentation
 title: "Calydon: High-Level Design Document"
-description: "A 2011 game design document for Calydon, an action-adventure RPG, rebuilt in 2026 as a docs-as-code website with MkDocs."
+description: "A game design document for Calydon, a narrative adventure, written in 2011, then rebuilt and updated in 2026 as a docs-as-code website with MkDocs."
 
 practice: Technical Communication
 type: Game design document
@@ -33,8 +33,8 @@ links:
 generator: mkdocs
 origin: repo
 status: draft
-updated: 2026-12-11
-ai_disclosure: Written by the author in 2011 with no AI. In 2026, an AI assistant helped convert it to a website and add the agent-ready files.
+updated: 2026-12-31
+ai_disclosure: Written by the author in 2011 with no AI. In 2026, an AI assistant helped convert it to a website, add the agent-ready files, and update the text to match the author's new design decisions.
 
 llms_txt_url: https://gamedesigndoc.richardrabil.com/llms.txt
 twin_url_pattern: "{page}index.md"
